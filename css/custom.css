@@ -26,3 +26,13 @@
 .pad-bottom-xl{
     padding-bottom: var(--spacing-xl);
 }
+@media (max-width: 1024px) {
+    .hidden-sm{
+        display: none;
+    }
+}
+@media (min-width: 1025px) {
+    .hidden-xl{
+        display: none;
+    }
+}
