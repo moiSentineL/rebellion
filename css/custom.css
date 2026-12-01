@@ -1,0 +1,28 @@
+.color-twitch{
+    color: #9146FF;
+}
+.flex-box{
+    display: flex;
+}
+.flex-col{
+    flex-direction: column;
+}
+.justify-center{
+    justify-content: center;
+}
+.align-center{
+    align-items: center;
+}
+.pad-xl{
+    padding: var(--spacing-xl);
+}
+.pad-x-xl{
+    padding-left: var(--spacing-xl);
+    padding-right: var(--spacing-xl);
+}
+.pad-top-xl{
+    padding-top: var(--spacing-xl);
+}
+.pad-bottom-xl{
+    padding-bottom: var(--spacing-xl);
+}
