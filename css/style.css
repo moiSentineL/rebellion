@@ -10,7 +10,7 @@
   .container {
 	position:relative;
 	width:100%;
-	max-width:37.5rem;     				/* 600px */
+	max-width:800rem;     				/* 600px */
     text-align:center;
 	margin:0 auto;
 	padding:var(--spacing-xl) var(--spacing-m) 0 var(--spacing-m);
